@@ -1,0 +1,47 @@
+# ---- secrets and local tool settings (never commit these) ----
+.env
+.env.*
+.mcp.json
+opencode.jsonc
+.opencode/
+.claude/
+.vscode/
+face_profile.json          # personal face-training data
+face_landmarker.task       # downloaded by vision_tracker.py on first run
+
+# ---- build output and caches ----
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+mobile/robot_head_app/build/
+mobile/robot_head_app/.dart_tool/
+mobile/robot_head_app/android/.gradle/
+mobile/robot_head_app/android/app/debug/
+mobile/robot_head_app/android/app/profile/
+mobile/robot_head_app/android/app/release/
+mobile/robot_head_app/.flutter-plugins-dependencies
+mobile/robot_head_app/**/*.iml
+mobile/robot_head_app/android/local.properties
+mobile/robot_head_app/android/gradlew
+mobile/robot_head_app/android/gradlew.bat
+mobile/robot_head_app/android/gradle/wrapper/gradle-wrapper.jar
+mobile/robot_head_app/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+mobile/robot_head_app/ios/Flutter/Generated.xcconfig
+mobile/robot_head_app/ios/Flutter/flutter_export_environment.sh
+mobile/robot_head_app/ios/Runner/GeneratedPluginRegistrant.*
+mobile/robot_head_app/ios/Flutter/ephemeral/
+
+# ---- Simulink / MATLAB generated ----
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.log
+hw_mock_log.txt
+~$*
+
+# ---- large CAD source files, kept on this PC only (too heavy to upload) ----
+cad/fully-assembled-head.step
+cad/animatronic-robot-head.pdf
